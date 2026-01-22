@@ -16,3 +16,5 @@ Chạy câu lệnh trong terminal để chương trình thực thi:
 cargo build
 cargo run
 ```
+
+Kết quả các khách hàng phù hợp sẽ nằm trong file loyal_customers.log
